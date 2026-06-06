@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jadwal Belajar AAS 2026</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0d1117;
+    color:white;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#58a6ff;
+}
+
+.card{
+    background:#161b22;
+    border:1px solid #30363d;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+}
+
+.card h2{
+    color:#58a6ff;
+    margin-bottom:10px;
+}
+
+.session{
+    background:#21262d;
+    padding:15px;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+.session h3{
+    color:#79c0ff;
+    margin-bottom:8px;
+}
+
+.task{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:8px 0;
+}
+
+.task input{
+    width:18px;
+    height:18px;
+}
+
+.progress-box{
+    position:sticky;
+    top:10px;
+    background:#161b22;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.progress{
+    height:20px;
+    background:#30363d;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    height:100%;
+    width:0%;
+    background:#2ea043;
+    transition:.3s;
+}
+
+.percent{
+    margin-top:8px;
+    text-align:center;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    margin-top:20px;
+    color:#8b949e;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📚 Jadwal Belajar AAS 2026</h1>
+
+<div class="progress-box">
+<h3>Progress Belajar</h3>
+<div class="progress">
+<div class="progress-bar" id="bar"></div>
+</div>
+<div class="percent" id="percent">0%</div>
+</div>
+
+<div class="card">
+<h2>Sabtu, 6 Juni 2026</h2>
+
+<div class="session">
+<h3>Pendidikan Agama (19.00 - 20.00)</h3>
+
+<div class="task"><input type="checkbox" class="cb"> Hafalkan dalil/istilah penting (25 menit)</div>
+<div class="task"><input type="checkbox" class="cb"> Istirahat (5 menit)</div>
+<div class="task"><input type="checkbox" class="cb"> Uji hafalan tanpa melihat buku (25 menit)</div>
+<div class="task"><input type="checkbox" class="cb"> Evaluasi (5 menit)</div>
+</div>
+
+<div class="session">
+<h3>Bahasa Indonesia (20.15 - 21.15)</h3>
+
+<div class="task"><input type="checkbox" class="cb"> Pahami struktur teks (25 menit)</div>
+<div class="task"><input type="checkbox" class="cb"> Istirahat (5 menit)</div>
+<div class="task"><input type="checkbox" class="cb"> Kerjakan 15 soal latihan (25 menit)</div>
+<div class="task"><input type="checkbox" class="cb"> Evaluasi (5 menit)</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Minggu, 7 Juni 2026</h2>
+
+<div class="session">
+<h3>Matematika</h3>
+<div class="task"><input type="checkbox" class="cb"> Pelajari rumus utama</div>
+<div class="task"><input type="checkbox" class="cb"> Kerjakan soal hitungan</div>
+</div>
+
+<div class="session">
+<h3>PPKn</h3>
+<div class="task"><input type="checkbox" class="cb"> Hafalkan nilai Pancasila</div>
+<div class="task"><input type="checkbox" class="cb"> Tes ingatan poin penting</div>
+</div>
+
+<div class="session">
+<h3>Pendidikan Agama (Review)</h3>
+<div class="task"><input type="checkbox" class="cb"> Simulasi ujian mandiri</div>
+</div>
+
+<div class="session">
+<h3>Bahasa Indonesia (Review)</h3>
+<div class="task"><input type="checkbox" class="cb"> Latihan soal cepat</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Senin, 8 Juni 2026</h2>
+
+<div class="session">
+<h3>Matematika</h3>
+<div class="task"><input type="checkbox" class="cb"> Review rumus sulit</div>
+<div class="task"><input type="checkbox" class="cb"> Kerjakan variasi soal baru</div>
+</div>
+
+<div class="session">
+<h3>PPKn</h3>
+<div class="task"><input type="checkbox" class="cb"> Pahami teori hukum</div>
+<div class="task"><input type="checkbox" class="cb"> Latihan pilihan ganda</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Selasa, 9 Juni 2026</h2>
+
+<div class="session">
+<h3>Bahasa Inggris</h3>
+<div class="task"><input type="checkbox" class="cb"> Hafal tenses</div>
+<div class="task"><input type="checkbox" class="cb"> Reading comprehension</div>
+</div>
+
+<div class="session">
+<h3>PJOK</h3>
+<div class="task"><input type="checkbox" class="cb"> Hafalkan peraturan olahraga</div>
+<div class="task"><input type="checkbox" class="cb"> Tes mandiri istilah olahraga</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Rabu, 10 Juni 2026</h2>
+
+<div class="session">
+<h3>IPA</h3>
+<div class="task"><input type="checkbox" class="cb"> Pahami konsep biologi</div>
+<div class="task"><input type="checkbox" class="cb"> Kerjakan latihan hitungan</div>
+</div>
+
+<div class="session">
+<h3>Informatika</h3>
+<div class="task"><input type="checkbox" class="cb"> Pahami algoritma</div>
+<div class="task"><input type="checkbox" class="cb"> Jawab soal teori komputer</div>
+</div>
+
+<div class="session">
+<h3>Seni Budaya</h3>
+<div class="task"><input type="checkbox" class="cb"> Hafalkan teknik seni</div>
+<div class="task"><input type="checkbox" class="cb"> Tes ingatan materi seni</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Kamis, 11 Juni 2026</h2>
+
+<div class="session">
+<h3>IPS</h3>
+<div class="task"><input type="checkbox" class="cb"> Pahami kronologi sejarah</div>
+<div class="task"><input type="checkbox" class="cb"> Tebak tanggal & tokoh penting</div>
+</div>
+
+<div class="session">
+<h3>Bahasa Sunda</h3>
+<div class="task"><input type="checkbox" class="cb"> Pelajari undak-usuk basa</div>
+<div class="task"><input type="checkbox" class="cb"> Latihan menerjemahkan kalimat</div>
+</div>
+</div>
+
+<footer>
+developer : Hamznotdev
+</footer>
+
+</div>
+
+<script>
+const checkbox = document.querySelectorAll(".cb");
+const bar = document.getElementById("bar");
+const percent = document.getElementById("percent");
+
+checkbox.forEach(box=>{
+    box.addEventListener("change",update);
+});
+
+function update(){
+    let checked = document.querySelectorAll(".cb:checked").length;
+    let total = checkbox.length;
+    let progress = (checked/total)*100;
+
+    bar.style.width = progress + "%";
+    percent.innerText = Math.round(progress) + "%";
+}
+
+update();
+</script>
+
+</body>
+</html>
